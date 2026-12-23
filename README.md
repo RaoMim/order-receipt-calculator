@@ -1,6 +1,6 @@
-# VS Code Debugging Practice
+# Order Receipt Calculator
 
-A small Node.js project for practising code navigation, refactoring and debugging in VS Code.
+A small Node.js command-line tool that calculates order totals, including shipping, and prints a receipt line for each customer.
 
 ## Run
 
@@ -8,15 +8,20 @@ A small Node.js project for practising code navigation, refactoring and debuggin
 node main.js
 ```
 
-You can also press `F5` in VS Code to use the included debug configuration.
+No dependencies are required.
 
-## The bug
+## Structure
 
-The first commit contains a deliberate bug: user 42 is charged $405 instead of $45.
+| File | Purpose |
+|---|---|
+| `main.js` | Prints a receipt for each order |
+| `pricing.js` | Calculates the order total |
+| `orders.js` | Sample order data |
 
-## What it practises
+## Debugging
 
-- Go to Definition, Find All References and Rename Symbol
-- Conditional breakpoints and logpoints
-- A shared debug setup in `.vscode/launch.json`
-- Fixing a bug on a branch and merging it
+Open the project in VS Code and press `F5`. The debug configuration is in `.vscode/launch.json`.
+
+## Known issue
+
+Totals are wrong when `shipping` is stored as text. For example, user 42 is charged $405 instead of $45.
