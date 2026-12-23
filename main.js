@@ -1,8 +1,8 @@
 const { orders } = require("./orders");
-const { calculateTotal } = require("./pricing");
+const { getOrderTotal } = require("./pricing");
 
 function printReceipt(order) {
-  const total = calculateTotal(order);
+  const total = getOrderTotal(order);
   console.log(`User ${order.userId}: ${order.item} = $${total}`);
 }
 
