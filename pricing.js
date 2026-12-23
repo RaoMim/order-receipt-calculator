@@ -1,8 +1,8 @@
-// calculateTotal adds shipping to the item cost.
-function calculateTotal(order) {
+// getOrderTotal adds shipping to the item cost.
+function getOrderTotal(order) {
   const subtotal = order.price * order.quantity;
-  const total = subtotal + order.shipping;
+  const total = subtotal + Number(order.shipping);
   return total;
 }
 
-module.exports = { calculateTotal };
+module.exports = { getOrderTotal };
