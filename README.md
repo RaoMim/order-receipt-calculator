@@ -22,6 +22,4 @@ No dependencies are required.
 
 Open the project in VS Code and press `F5`. The debug configuration is in `.vscode/launch.json`.
 
-## Known issue
 
-Totals are wrong when `shipping` is stored as text. For example, user 42 is charged $405 instead of $45.
